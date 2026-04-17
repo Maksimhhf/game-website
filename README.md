@@ -21,7 +21,7 @@ Dynamic and visually appealing website dedicated to video games. It features an 
 - Next.js 14+ (App Router)
 - React 18 + TypeScript
 - TailwindCSS
-- GSAP / Framer Motion (advanced animations and transitions)
+- GSAP
 
 **Additional:**
 - Fully responsive design
