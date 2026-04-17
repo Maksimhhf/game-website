@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Game Website
 
-## Getting Started
+**Modern and interactive gaming website** built with TypeScript and smooth animations. A stylish platform for games, news, and community.
 
-First, run the development server:
+![Project Banner](https://via.placeholder.com/1200x500/111827/FFFFFF?text=Game+Website)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🎯 About the Project
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Dynamic and visually appealing website dedicated to video games. It features an attractive dark design, high-quality interactive elements, beautiful animations, and smooth page transitions — an excellent demonstration of modern frontend development skills.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## ✨ Key Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- ⚡ Beautiful smooth animations and impressive page transitions (GSAP)
+- 🕹️ Interactive elements and game-like UI components
+- 📋 Dedicated **Games Section** with game cards, descriptions, and details
+- 🚀 Fast performance powered by Next.js
 
-## Learn More
+## 🛠 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+**Frontend:**
+- Next.js 14+ (App Router)
+- React 18 + TypeScript
+- TailwindCSS
+- GSAP / Framer Motion (advanced animations and transitions)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Additional:**
+- Fully responsive design
+- Performance optimized
+- Clean and scalable code
